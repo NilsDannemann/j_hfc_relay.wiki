@@ -1,3 +1,17 @@
-# General
+# After initial build
 
-Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
+### CSS
+- style.css (unoptimized)
+- google-font1.css
+- google-font2.css
+
+###JS
+- jquery.js
+- other scripts
+
+###ASSETS
+- google-font1
+- google-font2
+- fontawesome
+- ionicons
+- images
